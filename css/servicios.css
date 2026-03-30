@@ -1,0 +1,16 @@
+
+/* OLA FULL WIDTH */
+.wave-full{
+    width:100%;
+    background:#000000;
+    color:white;
+    text-align:center;
+    padding:40px 0 80px;
+    position:relative;
+  }
+  .wave-full svg{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+  }

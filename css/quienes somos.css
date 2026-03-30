@@ -1,0 +1,65 @@
+
+
+
+.header{
+  background: linear-gradient(90deg, #12161b, #8ca1a7);
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+}
+.card-pro{
+  border-left: 5px solid rgb(47, 35, 14);
+}
+
+
+/* OLA FULL WIDTH */
+.wave-full{
+  width:100%;
+  background:#000000;
+  color:white;
+  text-align:center;
+  padding:40px 0 80px;
+  position:relative;
+}
+.wave-full svg{
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:100%;
+}
+
+
+/* HERO */
+.hero {
+  background: url('https://picsum.photos/1200/500?20') center/cover no-repeat;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero h1 {
+  position: relative;
+  z-index: 2;
+}
+
+/* TARJETA */
+.card-pro {
+  border: none;
+  border-radius: 15px;
+}
+
+/* ICONOS LISTA */
+ul li {
+  margin-bottom: 8px;
+}
